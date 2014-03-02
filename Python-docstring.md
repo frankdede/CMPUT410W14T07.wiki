@@ -1,0 +1,1 @@
+http://legacy.python.org/dev/peps/pep-0257/#one-line-docstrings
