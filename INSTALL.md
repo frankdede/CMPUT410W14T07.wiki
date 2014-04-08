@@ -1,3 +1,5 @@
-1. Make sure you can connect to MYSQL server with an account that either have access to database 'c410' or have access to create database 'c410'.
+0. This program require these python packages listed below: flask, markdown, oauth, rauth, uuid, mysql-connector-python. If you have those packages already, please skip this step. Otherwise, if you have pip already, you can run [./pypkg.sh].
 
-1. Run [./install.sh -create_all] by giving username and password of the database. The script will create database 'c410' if it's not already there. Then create basic tables structure and populate the table with very basic environment and one admin account admin (password: 000000) and two standard account frank (password: 12345) and jack (password: 12345).
+1. Make sure you can connect to MYSQL server with an account that either have access to database 'c410' or have access to create database 'c410'. Run [python setup.py] and type the MYSQL user and password into the terminal.
+
+2. Run [./install.sh -create_all] by giving username and password of the database. The script will create database 'c410' if it's not already there. Then create basic tables structure and populate the table with very basic environment and one admin account **admin** (password: 000000) and two standard account **frank** (password: 12345) and **jack** (password: 12345).
