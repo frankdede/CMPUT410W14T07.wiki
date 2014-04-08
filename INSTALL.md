@@ -1,0 +1,3 @@
+1. Make sure you can connect to MYSQL server with an account that either have access to database 'c410' or have access to create database 'c410'.
+
+1. Run [./install.sh -create_all] by giving username and password of the database. The script will create database 'c410' if it's not already there. Then create basic tables structure and populate the table with very basic environment and one admin account admin (password: 000000) and two standard account frank (password: 12345) and jack (password: 12345).
