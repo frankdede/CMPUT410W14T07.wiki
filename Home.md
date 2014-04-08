@@ -7,7 +7,7 @@ How to Run This Program<br>
 [README] (https://github.com/frankdede/CMPUT410W14T07/wiki/README)
 
 Service APIs Documentation<br>
-[APIs]
+[APIs] (https://github.com/frankdede/CMPUT410W14T07/wiki/APIs)
 
 License Information<br>
 [License] (https://github.com/frankdede/CMPUT410W14T07/wiki/License)
