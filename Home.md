@@ -1,6 +1,6 @@
 Welcome to the CMPUT410W14T07 wiki!
 
-Procedures Before You Run This Program<br>
+Procedures Before You Run This Server<br>
 [INSTALL] (https://github.com/frankdede/CMPUT410W14T07/wiki/INSTALL)
 
 How to Run This Program<br>
